@@ -1,0 +1,14 @@
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.AssemblyInfoInputs.cache
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.AssemblyInfo.cs
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.csproj.CoreCompileInputs.cache
+C:\Users\ПК\source\repos\lab-7\lab-7-8\bin\Debug\net9.0\lab-7-8.exe
+C:\Users\ПК\source\repos\lab-7\lab-7-8\bin\Debug\net9.0\lab-7-8.deps.json
+C:\Users\ПК\source\repos\lab-7\lab-7-8\bin\Debug\net9.0\lab-7-8.runtimeconfig.json
+C:\Users\ПК\source\repos\lab-7\lab-7-8\bin\Debug\net9.0\lab-7-8.dll
+C:\Users\ПК\source\repos\lab-7\lab-7-8\bin\Debug\net9.0\lab-7-8.pdb
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.dll
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\refint\lab-7-8.dll
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.pdb
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\lab-7-8.genruntimeconfig.cache
+C:\Users\ПК\source\repos\lab-7\lab-7-8\obj\Debug\net9.0\ref\lab-7-8.dll

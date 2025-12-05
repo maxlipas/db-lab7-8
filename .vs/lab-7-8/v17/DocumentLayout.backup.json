@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u041A\\source\\repos\\lab-7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A0A9430-75EE-4762-BEF9-9CAA97A614B5}|lab-8\\lab-8.csproj|c:\\users\\\u043F\u043A\\source\\repos\\lab-7\\lab-8\\8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A0A9430-75EE-4762-BEF9-9CAA97A614B5}|lab-8\\lab-8.csproj|solutionrelative:lab-8\\8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E448BA82-A888-4AEE-A0C8-88C93ABC25F4}|lab-7-8\\lab-7.csproj|c:\\users\\\u043F\u043A\\source\\repos\\lab-7\\lab-7-8\\7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E448BA82-A888-4AEE-A0C8-88C93ABC25F4}|lab-7-8\\lab-7.csproj|solutionrelative:lab-7-8\\7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "8.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u041A\\source\\repos\\lab-7\\lab-8\\8.cs",
+              "RelativeDocumentMoniker": "lab-8\\8.cs",
+              "ToolTip": "C:\\Users\\\u041F\u041A\\source\\repos\\lab-7\\lab-8\\8.cs",
+              "RelativeToolTip": "lab-8\\8.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T04:12:45.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "7.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u041A\\source\\repos\\lab-7\\lab-7-8\\7.cs",
+              "RelativeDocumentMoniker": "lab-7-8\\7.cs",
+              "ToolTip": "C:\\Users\\\u041F\u041A\\source\\repos\\lab-7\\lab-7-8\\7.cs",
+              "RelativeToolTip": "lab-7-8\\7.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T03:22:34.544Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
