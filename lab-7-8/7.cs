@@ -1,4 +1,4 @@
-﻿
+﻿//Структуры Средний уровень 21вариант
 try
 {
     DateTime now = DateTime.Now;

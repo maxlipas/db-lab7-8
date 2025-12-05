@@ -1,4 +1,6 @@
-﻿using System;
+﻿//Работа с датой и временем. 11вариант Высокий уровень
+
+using System;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 try
 {
